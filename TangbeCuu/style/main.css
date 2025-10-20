@@ -1,0 +1,59 @@
+/* ===== CÀI ĐẶT NỀN TOÀN TRANG ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+
+  background: url('../img/background.jpg') no-repeat center center fixed;
+  background-size: cover;
+  background-attachment: fixed;
+  color: #333;
+}
+
+/* ===== TÙY CHỈNH PHẦN CONTAINER ===== */
+.container {
+  background-color: rgba(255, 255, 255, 0.85); /* nền trắng mờ dễ đọc */
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 800px;
+  margin: 50px auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== CHỮ, HEADING, V.V. ===== */
+h1, h3, h5, p {
+  text-align: center;
+}
+
+/* ===== ẢNH TRANG TRÍ (GIF) ===== */
+.profile-picture,
+.hat {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===== CÁC BÓNG BAY ===== */
+.baloons img {
+  width: 50px;
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-30px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* ===== ĐẢM BẢO TOÀN TRANG ĐẸP TRÊN MOBILE ===== */
+@media (max-width: 600px) {
+  .container {
+    padding: 15px;
+    margin: 20px;
+  }
+}
